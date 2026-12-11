@@ -1,0 +1,19 @@
+
+# Dataset files
+data/Actor_*/
+data/processed/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+.venv/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Temporary files
+*.tmp
+.DS_Store

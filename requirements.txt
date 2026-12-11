@@ -1,0 +1,6 @@
+
+numpy
+torch
+soundfile
+python_speech_features
+streamlit
